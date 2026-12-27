@@ -10,6 +10,6 @@
 
 ### 📫 Connect With Me
 * **Email:** [mario.penna@studenti.unina.it](mailto:mario.penna@studenti.unina.it)
-* **WebSite:** [bickpenna.it](bickpenna.it)
+* **WebSite:** [bickpenna.it](bickpenna.com)
 * **Instagram:** [@bickpenna](https://www.instagram.com/bickpenna/)
 * **X:** [@bickpenna](https://x.com/bickpenna)
